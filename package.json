@@ -1,0 +1,20 @@
+{
+  "name": "bin-site",
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "socket.io-client": "^4.0.0",
+    "vue": "^3.0.5",
+    "vue-3-socket.io": "^1.0.2",
+    "vue-socket.io": "^3.0.10"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^1.1.5",
+    "@vue/compiler-sfc": "^3.0.5",
+    "vite": "^2.1.3"
+  }
+}
