@@ -1,0 +1,34 @@
+# Node及bower包
+node_modules/
+bower_components/
+
+# Mac 系统文件
+.DS_Store
+
+# webStorm 文件
+.idea
+
+# hbuilder 文件
+.project
+
+# vscode 文件
+.vscode
+
+# Vim 临时文件
+*.swp
+
+# NPM 日志
+npm-debug.log
+
+# 证书文件
+*.pem
+!dev-key.pem
+!dev-crt.pem
+
+# 各类日志
+*.log
+
+# 编译后的代码
+build/
+dist/
+dev/

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+	<head>
+		<meta charset="utf-8">
+		<title>citySelect</title>
+		<script src="http://www.syncdisk.cn/js/jquery-1.11.3.min.js" type="text/javascript" charset="utf-8"></script>
+		<script src="js/jquery.cityselect.js" type="text/javascript" charset="utf-8"></script>
+		<style type="text/css">
+			#city {
+				position: absolute;
+				display: inline-block;
+				z-index: 1000;
+				opacity: .8;
+			}
+			.prov,
+			.city,
+			.dist {
+				width: auto;
+				height: 50px;
+				font-size: 25px;
+				font-weight: bold;
+				padding: 5px;
+				text-align: -webkit-center
+			}
+		</style>
+	</head>
+
+	<body>
+		<div id="city">
+			<select class="prov"></select>
+			<select class="city"></select>
+			<select class="dist"></select>
+		</div>
+	</body>
+	<script type="text/javascript">
+		$("#city").citySelect({
+			url: "js/city.min.js",
+			prov: "湖南", //省份
+			city: "长沙", //城市
+			dist: "岳麓区", //区县
+			nodata: "none" //当子集无数据时，隐藏select
+		});
+	</script>
+
+</html>

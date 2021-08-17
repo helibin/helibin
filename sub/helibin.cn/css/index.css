@@ -1,0 +1,54 @@
+body {
+	background: url(../img/黑色磨砂12x12.png) repeat;
+}
+.banner-pic {
+	position: relative;
+	background: url(../img/地铁迷城.jpg) no-repeat;
+	background-size: 100% 100%;
+}
+#city {
+	position: relative;
+	display: inline-block;
+	z-index: 1000;
+	opacity: .5;
+	height: 5rem;
+	/*line-height: 70px;*/
+	
+	float: left;
+}
+.prov,
+.city,
+.dist {
+	width: auto;
+	height: 5rem;
+	font-size: 25px;
+	font-weight: bold;
+	padding: 5px;
+	text-align: -webkit-center;
+	cursor: pointer;
+}
+.toUp,
+.toDown {
+	position: absolute;
+	z-index: 1;
+	top: 0px;
+	width: 100px;
+	height: 30px;
+	line-height: 30px;
+	font-weight: bold;
+	border-radius: 3px;
+	box-shadow: 0 3px 10px #272727;
+	background-color: rgba(0, 255, 0, .2);
+	cursor: pointer;
+	display: none;
+}
+.toUp {
+	left: 0;
+}
+.toDown {
+	right: 0;
+}
+.toUp:hover,
+.toDown:hover {
+	background-color: rgba(0, 255, 0, .8);
+}

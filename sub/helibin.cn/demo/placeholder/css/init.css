@@ -1,0 +1,60 @@
+*:after,
+*:before {
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+}
+body {
+	overflow: hidden;
+	background-color: #fff;
+	user-select: none;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-o-user-select: none;
+	-ms-user-select: none;
+}
+.clearfix:after {
+	visibility: hidden;
+	display: block;
+	font-size: 0;
+	content: " ";
+	clear: both;
+	height: 0
+}
+.clearfix {
+	*zoom: 1;
+	text-align: center;
+}
+/* S-top-banner的span的样式*/
+
+.fl {
+	/*float: left;*/
+}
+.fr {
+	/*float: right*/
+}
+.fl,
+.fr {
+	_display: inline
+}
+/* E-top-banner的span的样式*/
+
+.top-banner {
+	position: absolute;
+	z-index: 999;
+	left: 0;
+	top: 0;
+	height: 4rem;
+	line-height: 4rem;
+	padding: 0 3rem;
+	width: 100%;
+	font-size: 1rem;
+	background-color: rgba(0, 0, 0, 0.15);
+	color: #272727;
+	text-shadow: 1px 1px 3px #777;
+	box-shadow: 0 1px 0 #fff;
+}
+.top-banner a {
+	color: #fff;
+	text-decoration: none;
+}
