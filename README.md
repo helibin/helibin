@@ -1,9 +1,9 @@
 <!--
  * @Author: your name
  * @Date: 2021-08-17 22:12:53
- * @LastEditTime: 2021-08-17 22:13:08
- * @LastEditors: Please set LastEditors
+ * @LastEditTime: 2022-11-12 15:10:34
+ * @LastEditors: Lybeen
  * @Description: In User Settings Edit
- * @FilePath: /mine/scaffold/scaffold/bin-site/README.md
+ * @FilePath: /scaffold/logs/bin-site/README.md
 -->
-网站模板
+vite网站模板
